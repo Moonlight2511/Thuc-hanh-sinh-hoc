@@ -1,4 +1,4 @@
-:root { --nhan: #2dd4bf; --nhan2: #818cf8; --nen: #05070d; --khoi: rgba(17,24,39,.82); --chu: #e5e7eb; --mo: #edf0f0; --vien: rgba(148,163,184,.22); }
+:root { --nhan: #2dd4bf; --nhan2: #818cf8; --nen: #05070d; --khoi: rgba(17,24,39,.82); --chu: #e5e7eb; --mo: #ffffff; --vien: rgba(148,163,184,.22); }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { font-family: system-ui, Arial, sans-serif; background: var(--nen); color: var(--chu); line-height: 1.6; }
