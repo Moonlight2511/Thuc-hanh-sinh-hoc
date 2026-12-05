@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Vaccine tái tổ hợp
+    </title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>
+        VACCINE TÁI TỔ HỢP
+      </h1>
+      <p>
+        Sinh học thực hành: Thiết kế web
+      </p>
+    </header>
+    <nav>
+      <ul>
+        <li>
+          <a href="#nguyen-ly">
+            Nguyên lý
+          </a>
+        </li>
+        <li>
+          <a href="#phan-loai">
+            Phân loại
+          </a>
+        </li>
+        <li>
+          <a href="#quy-trinh">
+            Quy trình
+          </a>
+        </li>
+        <li>
+          <a href="#thanh-tuu">
+            Thành tựu
+          </a>
+        </li>
+        <li>
+          <a href="#uu-nhuoc">
+            Ưu – nhược điểm
+          </a>
+        </li>
+        <li>
+          <a href="#so-sanh">
+            So sánh
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <main>
+      <section id="nguyen-ly">
+        <h2>
+          I. Nguyên lý
+        </h2>
+        <p>
+          Vaccine này dựa vào nguyên lý đưa kháng nguyên của mầm bệnh dưới dạng mã gene vào cơ thể để gây đáp ứng miễn dịch, bắt chước sự nhiễm trùng trong tự nhiên để kích thích hệ miễn dịch nhưng an toàn hơn, không gây chết người như mầm bệnh thật.
+        </p>
+      </section>
+      <section id="phan-loai">
+        <h2>
+          II. Phân loại
+        </h2>
+        <p>
+          Có 3 loại vaccine:
+        </p>
+        <div class='the'>
+          <h3>
+            1. Vaccine protein tái tổ hợp
+          </h3>
+          <p>
+            Công nghệ này sử dụng gene mã hóa kháng nguyên để đưa vào hệ thống biểu hiện (Expression system) như vi khuẩn, nấm. Từ đó vi khuẩn, nấm (hệ thống biểu hiện) có thể sản sinh ra protein kháng nguyên giống với mầm bệnh.
+          </p>
+        </div>
+        <div class='the'>
+          <h3>
+            2. Vaccine tái tổ hợp sống sử dụng vector vi khuẩn hoặc vector virus
+          </h3>
+          <p>
+            Cơ bản là sử dụng vi sinh vật đã bị vô hại hóa đóng vai trò là vật chứa để chuyển gene mã hóa cho kháng nguyên mầm bệnh vào cơ thể người, động vật.
+          </p>
+          <p>
+            Có 2 con đường chính:
+          </p>
+          <ul class="ds">
+            <li>
+              <b>
+                Con đường vector virus:
+              </b>
+              sử dụng virus vô hại để vận chuyển DNA chứa gene mã hóa cho protein kháng nguyên của mầm bệnh. Có thể hiểu là gene của kháng nguyên mầm bệnh được gói trong lớp vỏ virus, và có thể xâm nhập vào tế bào. Khi virus tái tổ hợp đưa DNA xâm nhập vào tế bào của cơ thể, đoạn DNA này sẽ được phiên mã và dịch mã, tạo ra kháng nguyên biểu hiện lên màng tế bào thông qua cổng MHC lớp I. Giúp hệ miễn dịch nhận biết kháng nguyên lạ và gây đáp ứng miễn dịch.
+            </li>
+            <li>
+              <b>
+                Con đường vi khuẩn:
+              </b>
+              sử dụng vi khuẩn (thường là vi khuẩn E. coli) đã bị vô hại hóa, và truyền plasmid chứa gene của kháng nguyên vào tế bào vi khuẩn, tế bào này sẽ giống một cỗ máy liên tục sản xuất ra protein kháng nguyên và biểu hiện lên trên màng tế bào. Từ đây hệ thống miễn dịch sẽ nhận ra kháng nguyên lạ trôi nổi trong cơ thể và gây đáp ứng miễn dịch.
+            </li>
+          </ul>
+        </div>
+        <div class='the'>
+          <h3>
+            3. Vaccine DNA/mRNA
+          </h3>
+          <p>
+            Vaccine này có cơ chế đơn giản là mô phỏng quá trình nhiễm virus. Đưa trực tiếp đoạn mã di truyền vào tế bào của cơ thể người hoặc động vật. Tế bào chủ sẽ tiếp nhận đoạn gene này rồi phiên mã và dịch mã tạo ra kháng nguyên, con đường sau đó sẽ xảy ra đáp ứng miễn dịch như vaccine tái tổ hợp sống sử dụng vector virus.
+          </p>
+        </div>
+        <figure>
+          <img src="images/325627_1_En_9_Fig2_HTML.jpg" alt="Sơ đồ so sánh độ an toàn và hiệu quả giữa các loại vaccine">
+          <figcaption>
+            So sánh độ an toàn (Safety) và hiệu quả (Efficacy) giữa các loại vaccine
+          </figcaption>
+        </figure>
+      </section>
+      <section id="quy-trinh">
+        <h2>
+          III. Quy trình sản xuất
+        </h2>
+        <ol>
+          <li>
+            <b>
+              Chọn nguyên liệu:
+            </b>
+            Chuẩn bị đoạn DNA ngoại lai (gen mã hóa kháng nguyên) và thể truyền (Vd: vector plasmid).
+          </li>
+          <li>
+            <b>
+              Cắt và ghép gen:
+            </b>
+            Dùng enzyme giới hạn (Restriction Endonuclease) để cắt phân tử DNA ở vị trí xác định, thu được đoạn gene mã hóa kháng nguyên, sau đó dùng enzyme DNA ligase để nối đoạn gen ngoại lai vào vector tạo thành DNA tái tổ hợp hoàn chỉnh.
+          </li>
+          <li>
+            <b>
+              Đưa vào tế bào chủ:
+            </b>
+            Chuyển DNA tái tổ hợp vào tế bào nhận (như vi khuẩn E. coli, nấm men, hoặc tế bào nuôi cấy) để nhân bản và tổng hợp ra protein mong muốn.
+          </li>
+          <li>
+            <b>
+              Thu hoạch và tinh chế:
+            </b>
+            Phá vỡ tế bào (nếu cần), giải phóng, phân lập và thanh lọc protein kháng nguyên đạt độ tinh khiết cao.
+          </li>
+          <li>
+            <b>
+              Hoàn thiện thành phẩm:
+            </b>
+            Bổ sung tá dược nhằm đảm bảo tăng cường khả năng kích thích hệ miễn dịch, bảo quản sản phẩm. Rồi cuối cùng là đóng gói và kiểm định chất lượng.
+          </li>
+        </ol>
+      </section>
+      <section id="thanh-tuu">
+        <h2>
+          IV. Thành tựu
+        </h2>
+        <p>
+          Hiện nay đã có vaccine tái tổ hợp cho viêm gan B, ung thư tử cung do virus HPV, và Covid-19, phế cầu, sốt xuất huyết, cúm.
+        </p>
+        <p>
+          Trong số đó có thể kể đến những vaccine tiêu biểu như:
+        </p>
+        <p>
+          Vaccine phòng viêm gan B tái tổ hợp Gene-HBvax phòng bệnh viêm gan B, lây qua dịch cơ thể. Vaccine này được sản xuất từ quá trình nuôi cấy trong phòng thí nghiệm để thu được protein kháng nguyên của virus viêm gan B (HBsAg) tinh khiết.
+        </p>
+        <figure>
+          <img src="images/benh-viem-gan-b-la-gi-1.jpg" alt="Ảnh virus viêm gan B">
+          <figcaption>
+            Ảnh virus viêm gan B
+          </figcaption>
+        </figure>
+        <p>
+          Vaccine protein tái tổ hợp phòng COVID-19 chủ yếu sử dụng protein gai S (protein S) của virus SARS-CoV-2 hoặc một phần quan trọng của nó là miền liên kết thụ thể (Receptor Binding Domain - RBD).
+        </p>
+        <figure>
+          <img src="images/Novel_Coronavirus_SARS-CoV-2.png" alt="Ảnh virus SARS-CoV-2">
+          <figcaption>
+            Virus SARS-CoV-2
+          </figcaption>
+        </figure>
+      </section>
+      <section id="uu-nhuoc">
+        <h2>
+          V. Ưu điểm và nhược điểm
+        </h2>
+        <div class='luoi'>
+          <div class='the'>
+            <h3>
+              Ưu điểm
+            </h3>
+            <ul class="ds">
+              <li>
+                Không có nguy cơ mầm bệnh lây lan, hay mắc bệnh như vaccine từ mầm bệnh giảm độc lực, hoặc vaccine từ mầm bệnh đã bị vô hiệu hóa.
+              </li>
+              <li>
+                Có thể sản xuất với quy mô lớn.
+              </li>
+              <li>
+                Độ tinh khiết của sản phẩm là rất cao.
+              </li>
+              <li>
+                Có thể gây đáp ứng miễn dịch rất hiệu quả. Thường chỉ cần 1-2 mũi là hệ miễn dịch đã sản sinh ra kháng thể và dòng tế bào nhớ.
+              </li>
+            </ul>
+          </div>
+          <div class='the'>
+            <h3>
+              Nhược điểm
+            </h3>
+            <ul class="ds">
+              <li>
+                Giá thành cao.
+              </li>
+              <li>
+                Điều kiện bảo quản sản phẩm nghiêm ngặt.
+              </li>
+              <li>
+                Yêu cầu nhiều thiết bị và nguyên vật liệu.
+              </li>
+              <li>
+                Một số virus, vi khuẩn được vô hại hóa sẽ không hiệu quả nếu cơ thể người bệnh đã tiếp xúc với loại virus, vi khuẩn đó.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="so-sanh">
+        <h2>
+          So sánh với các vaccine khác
+        </h2>
+        <div class='luoi'>
+          <div class='the'>
+            <h3>
+              Vaccine giảm độc lực
+            </h3>
+            <p>
+              Được sản xuất từ tác nhân gây bệnh đã được làm suy yếu, giảm độc lực nên không có khả năng gây bệnh cho người được tiêm.
+            </p>
+            <h4>
+              Ưu điểm
+            </h4>
+            <ul class="ds">
+              <li>
+                Đáp ứng miễn dịch đạt được gần giống hoàn toàn với mắc bệnh tự nhiên, nhanh chóng, tạo ra kháng thể mạnh, lâu dài.
+              </li>
+            </ul>
+            <h4>
+              Nhược điểm
+            </h4>
+            <ul class="ds">
+              <li>
+                Các tác nhân từ bên ngoài như ánh sáng, nhiệt độ, độ ẩm,... có thể làm ảnh hưởng đến chất lượng vaccine, khiến vaccine giảm hoặc mất hiệu quả.
+              </li>
+              <li>
+                Có tỉ lệ phát sinh đột biến từ mầm bệnh =&gt; tạo ra chủng bệnh mới, có thể khỏe hơn, nguy hiểm hơn.
+              </li>
+            </ul>
+          </div>
+          <div class='the'>
+            <h3>
+              Vaccine bất hoạt
+            </h3>
+            <p>
+              Gồm các mầm bệnh được triệt tiêu nhưng vẫn mang đặc điểm như mầm bệnh thông thường. Khi đưa vào cơ thể, hệ miễn dịch sẽ nhận biết và chống lại, xử lý mầm bệnh đã chết như bệnh thực sự.
+            </p>
+            <h4>
+              Ưu điểm
+            </h4>
+            <ul class="ds">
+              <li>
+                Do mầm bệnh đã được xử lý nên tương đối an toàn với mọi người.
+              </li>
+            </ul>
+            <h4>
+              Nhược điểm
+            </h4>
+            <ul class="ds">
+              <li>
+                Chỉ kích thích phản ứng qua trung gian kháng thể. Các phản ứng này yếu và thời gian tồn tại ngắn. Để khắc phục, vaccine loại này thường được tiêm cùng chất bổ trợ và cần tiêm nhắc lại.
+              </li>
+              <li>
+                Mầm bệnh có tỉ lệ tái hoạt động trong cơ thể người bệnh dưới các tác nhân khác nhau.
+              </li>
+            </ul>
+          </div>
+          <div class='the'>
+            <h3>
+              Vaccine giải độc
+            </h3>
+            <p>
+              Được tạo ra từ độc tố của vi khuẩn.
+            </p>
+            <h4>
+              Ưu điểm
+            </h4>
+            <ul class="ds">
+              <li>
+                An toàn cho người dùng, độ ổn định cao và ít khi bị ảnh hưởng bởi sự thay đổi nhiệt độ, độ ẩm và ánh sáng.
+              </li>
+            </ul>
+            <h4>
+              Nhược điểm
+            </h4>
+            <ul class="ds">
+              <li>
+                Quy trình sản xuất vaccine phải được kiểm soát chặt chẽ để đảm bảo hiệu quả tốt nhất mà không làm thay đổi quá mức hình dạng kháng nguyên, dẫn đến chi phí sản xuất cao.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <h3>
+        Thành viên thực hiện
+      </h3>
+      <div class="thanh-vien">
+        <div class="nhom">
+          <h4>
+            Thiết kế web
+          </h4>
+          <ul>
+            <li>
+              Nguyễn Tuấn Kiệt
+            </li>
+          </ul>
+        </div>
+        <div class="nhom">
+          <h4>
+            Nội dung
+          </h4>
+          <ul>
+            <li>
+              Vũ Lê Minh
+            </li>
+          </ul>
+        </div>
+        <div class="nhom rong">
+          <h4>
+            Hỗ trợ
+          </h4>
+          <ul>
+            <li>
+              Phan Nguyễn Bảo Ngọc
+            </li>
+            <li>
+              Phạm Thuỳ Dương
+            </li>
+            <li>
+              Nguyễn Minh Ngọc Như
+            </li>
+            <li>
+              Đinh Diệu Anh
+            </li>
+            <li>
+              Hoàng Quang Minh
+            </li>
+            <li>
+              Phạm Quốc Việt
+            </li>
+            <li>
+              Nguyễn Đức Mạnh
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </footer>
+    <script src="script.js">
+    </script>
+  </body>
+</html>

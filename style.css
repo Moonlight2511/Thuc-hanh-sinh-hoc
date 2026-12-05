@@ -1,0 +1,67 @@
+:root { --nhan: #2dd4bf; --nhan2: #818cf8; --nen: #05070d; --khoi: rgba(17,24,39,.82); --chu: #e5e7eb; --mo: #94a3b8; --vien: rgba(148,163,184,.22); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, Arial, sans-serif; background: var(--nen); color: var(--chu); line-height: 1.6; }
+
+#nen-dong { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+#tien-do { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, var(--nhan), var(--nhan2)); z-index: 20; }
+
+header { text-align: center; padding: 96px 16px; }
+header h1 { font-size: clamp(2rem, 7vw, 3.6rem); background: linear-gradient(90deg, var(--nhan), var(--nhan2), var(--nhan)); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: chay 6s linear infinite; }
+header p { color: var(--mo); }
+@keyframes chay { to { background-position: 200% center; } }
+
+nav { position: sticky; top: 0; z-index: 10; background: rgba(5,7,13,.8); backdrop-filter: blur(10px); border-bottom: 1px solid var(--vien); }
+nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; padding: 10px 16px; }
+nav li { margin: 0; }
+nav a { display: block; color: var(--chu); text-decoration: none; font-weight: 600; padding: 4px 12px; border-radius: 20px; transition: .25s; }
+nav a:hover { color: var(--nhan); }
+nav a.dang-xem { background: var(--nhan); color: var(--nen); }
+
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+section { background: var(--khoi); border: 1px solid var(--vien); border-radius: 14px; padding: 24px; margin-bottom: 28px; scroll-margin-top: 110px; transition: opacity .7s, transform .7s, border-color .3s, box-shadow .3s; }
+section:hover { border-color: var(--nhan); box-shadow: 0 0 24px rgba(45,212,191,.15); }
+section.an { opacity: 0; transform: translateY(40px); }
+
+h2 { color: var(--nhan); margin-bottom: 12px; }
+h3, h4 { margin: 4px 0 8px; }
+h3 { color: #c7d2fe; }
+p { margin-bottom: 10px; }
+li { margin-bottom: 6px; }
+ol, ul.ds { padding-left: 20px; }
+mark { background: #facc15; color: #111; }
+
+.luoi { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.the { border: 1px solid var(--vien); border-radius: 10px; padding: 16px; margin-bottom: 16px; background: rgba(30,41,59,.55); transition: transform .25s, border-color .25s; }
+.the:hover { transform: translateY(-4px); border-color: var(--nhan2); }
+.luoi .the { margin-bottom: 0; }
+
+figure { text-align: center; margin: 16px 0; }
+figure img { max-width: 100%; height: auto; border-radius: 10px; cursor: zoom-in; transition: transform .3s; }
+figure img:hover { transform: scale(1.03); }
+figure img[src$="image.png"] { display: block; width: 100%; max-width: 500%; height: auto; object-fit: contain; }
+figure img[src*="viem-gan-b"] { display: block; width: 100%; max-width: 100%; height: auto; }
+figcaption { color: var(--mo); font-size: .9rem; }
+
+#phong-to { position: fixed; inset: 0; z-index: 30; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.92); cursor: zoom-out; }
+#phong-to.mo { display: flex; }
+#phong-to img { width: min(96vw, 1200px); max-height: 95vh; object-fit: contain; }
+
+#len-dau { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--nhan); color: var(--nen); font-size: 1.3rem; cursor: pointer; opacity: 0; visibility: hidden; transition: .3s; z-index: 15; }
+#len-dau.hien { opacity: 1; visibility: visible; }
+
+footer { text-align: left; padding: 24px 16px; color: var(--mo); border-top: 1px solid var(--vien); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+}
+header h1, header p { filter: drop-shadow(0 0 6px #000) drop-shadow(0 0 14px #000); }
+footer h3 { color: var(--nhan); margin-bottom: 12px; }
+footer h4 { color: #c7d2fe; margin: 0 0 6px; }
+footer ul { list-style: none; }
+footer li { margin: 0 0 2px; color: var(--chu); }
+footer p { margin: 16px 0 0; }
+.thanh-vien { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; max-width: 960px; }
+.nhom.rong { grid-column: 1 / -1; }
+.nhom.rong ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2px 20px; }
